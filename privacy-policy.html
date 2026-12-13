@@ -43,105 +43,96 @@
       margin: 16px 0;
     }
     a { color: var(--accent); }
-    table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.93rem; }
-    th, td { text-align: left; padding: 10px; border: 1px solid var(--border); vertical-align: top; }
-    th { background: #f1f5f9; }
+    code { overflow-wrap: anywhere; }
+    a { overflow-wrap: anywhere; }
+    @media (max-width: 480px) {
+      body { padding: 0; }
+      main { padding: 20px; border: 0; }
+    }
   </style>
 </head>
 <body>
   <main>
     <h1>Privacy Policy</h1>
-    <p class="meta">
-      <strong>Developer / Studio:</strong> GreatestMobileDev<br />
-      <strong>Covered Games:</strong> <em>Grow Wings!</em> (<code>com.greatestmobiledev.growwings</code>) and other mobile games published by GreatestMobileDev on Google Play<br />
-      <strong>Last Updated:</strong> December 10, 2026<br />
-      <strong>Contact Email:</strong> <a href="mailto:letsdisdoggie@gmail.com">letsdisdoggie@gmail.com</a>
-    </p>
+    <p class="meta"><strong>Grow Wings!</strong> by GreatestMobileDev<br>
+      <code>com.greatestmobiledev.growwings</code><br>
+      Updated December 13, 2026</p>
 
-    <div class="callout">
-      <strong>Plain-English Summary:</strong> Our games do not require creating an account with your name, email address, or phone number. On first launch, we show a neutral age screen so players under 13 automatically receive child-safe, non-personalized ads and restricted analytics in compliance with COPPA and Google Play's Families Policy.
-    </div>
+    <p class="callout">You can play without signing in. To see your Support ID, open
+      <strong>Settings → Privacy &amp; Support</strong>. For help or deletion, email
+      <a href="mailto:letsdisdoggie@gmail.com">letsdisdoggie@gmail.com</a>.</p>
 
-    <h2>1. Mixed Audience &amp; Children's Privacy (COPPA / GDPR-K / Google Play Families)</h2>
-    <p>
-      Our games are designed for a general (mixed) audience that may include children under 13 (or the applicable age of digital consent in your country, such as under 16 in certain EEA jurisdictions) as well as teens and adults.
-    </p>
-    <ul>
-      <li><strong>Neutral Age Screen:</strong> On first launch, the game presents a neutral age gate. We do not store the player's exact birth date on our servers; the device only stores whether the session must run in child-directed mode.</li>
-      <li><strong>Protections for Players Under 13:</strong> When a player indicates they are under the age of digital consent, our game automatically:
-        <ul>
-          <li>Flags all ad requests for child-directed treatment (<code>tagForChildDirectedTreatment = true</code>) with a maximum ad content rating of <strong>G</strong>.</li>
-          <li>Serves only contextual, non-personalized ads from Google Play Families Self-Certified ad SDKs.</li>
-          <li>Disables personalized advertising identifiers (Android Advertising ID / GAID) and behavioral ad tracking.</li>
-        </ul>
-      </li>
-      <li><strong>No Personal Information Collected From Children:</strong> We do not knowingly collect names, email addresses, precise GPS location, photos, contacts, or chat messages from children.</li>
-      <li><strong>Parental Rights:</strong> Parents or legal guardians may contact us at <a href="mailto:letsdisdoggie@gmail.com">letsdisdoggie@gmail.com</a> at any time to ask questions or request deletion of any anonymous gameplay or purchase records associated with their child's device.</li>
-    </ul>
+    <h2>What stays on your device</h2>
+    <p>The age screen asks for your birth year. The game saves that year
+      (<code>birth_year</code>), the year you answered (<code>checked_year</code>),
+      whether you finished the check and whether child protections apply.
+      The game uses these values locally and does not send either year to our servers,
+      advertisers or analytics services. It does not ask for your birthday.</p>
+    <p>At launch, we use the current year to check the saved birth year. We keep child
+      protections on through the calendar year in which you turn 13 because we cannot tell
+      whether your birthday has passed. While your age is unknown, the game waits to
+      start ads and keeps analytics off.</p>
+    <p>The game also saves progress, ad counters, a randomly generated installation ID
+      and receipts awaiting verification. Your Support ID is this installation ID.
+      A fresh install without a restored save gets a new ID.</p>
 
-    <h2>2. Information Collected Automatically</h2>
-    <p>We collect only the minimum technical data needed to run the game, fix crashes, verify purchases, and support advertising:</p>
-    <table>
-      <thead>
-        <tr>
-          <th>Data Category</th>
-          <th>Purpose</th>
-          <th>Under-13 Players</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><strong>Anonymous Player ID</strong> (random device/app-generated UUID)</td>
-          <td>Stores your unlocked passes, gem balance, and purchase restore state on our server (Supabase) without requiring a login.</td>
-          <td>Used strictly for internal app functionality (purchase restoration &amp; anti-fraud). Not used for cross-app tracking.</td>
-        </tr>
-        <tr>
-          <td><strong>Purchase Receipts &amp; Entitlements</strong> (Google Play order/token)</td>
-          <td>Verifies Google Play in-app purchases server-side, prevents duplicate/fraudulent grants, and restores permanent passes after reinstall.</td>
-          <td>Used strictly to fulfill and restore Google Play purchases.</td>
-        </tr>
-        <tr>
-          <td><strong>Crash Logs &amp; Diagnostics</strong> (device model, OS version, crash stack traces)</td>
-          <td>Identifies and fixes game crashes and performance bugs (Firebase Crashlytics).</td>
-          <td>Used strictly for app stability and debugging.</td>
-        </tr>
-        <tr>
-          <td><strong>Gameplay &amp; Ad Telemetry</strong> (level/flight events, ad impressions)</td>
-          <td>Measures game balance, retention, and ad performance (Firebase Analytics &amp; Google AdMob).</td>
-          <td>Personalized analytics &amp; Advertising ID collection are disabled for under-13 users.</td>
-        </tr>
-      </tbody>
-    </table>
+    <h2>Ads and privacy choices</h2>
+    <p>Google AdMob provides optional rewarded videos and occasional full-screen ads
+      when you return to the hub. For players under 13 and anyone else in child mode,
+      the game requests child-directed treatment, non-personalized ads and a maximum
+      ad content rating of G.</p>
+    <p>For older players, the game requests consent information from Google’s User
+      Messaging Platform. If Google requires a privacy options entry, including where
+      applicable in the EU or UK, open <strong>Privacy &amp; Support → Ad Privacy Options</strong>
+      to review your choices. Ad settings and consent can affect the ads you see.</p>
 
-    <h2>3. Third-Party Services &amp; SDKs</h2>
-    <p>We use only trusted, industry-standard infrastructure and Google Play Families Self-Certified SDKs where applicable:</p>
-    <ul>
-      <li><strong>Google Play Billing:</strong> Processes all in-app purchases securely. We never see, collect, or store your credit card, bank, or payment details. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</li>
-      <li><strong>Google AdMob:</strong> Displays rewarded and interstitial ads. For under-13 players, ads are restricted to non-personalized, G-rated contextual ads. See <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Google AdMob Privacy &amp; Policies</a>.</li>
-      <li><strong>Google Firebase (Analytics &amp; Crashlytics):</strong> Provides crash reporting and aggregated app telemetry. See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy Information</a>.</li>
-      <li><strong>Supabase:</strong> Hosts our encrypted cloud database used exclusively to verify Google Play purchase receipts and restore player entitlements. See <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase Privacy Policy</a>.</li>
-    </ul>
+    <h2>Gameplay and monetization events</h2>
+    <p>Only players who pass the 13+ age check can send gameplay and monetization
+      analytics. The game disables Firebase Analytics collection and Supabase telemetry
+      for players under 13, players in child mode and players whose age is unknown.</p>
+    <p>We use these events to measure return visits, game progress and ad performance.
+      Supabase stores the game ID, an install-linked player ID
+      (<code>player_id</code>, stored as <code>obfuscated_account_id</code>), an event ID
+      (<code>event_id</code>, sent as <code>client_event_id</code>), the event name,
+      a server timestamp and selected event properties. Examples include session starts,
+      flight duration, reward offers, ad impressions, revenue and currency.</p>
+    <p>These event properties exclude names, contact details, birth years, advertising
+      IDs and free-form messages. The random ID lets us associate events with the same
+      installation. Firebase Analytics receives game and purchase events on Android.
+      AdMob and Firebase can also report ad revenue for campaign measurement.
+      <strong>Firebase Crashlytics is disabled in V1.</strong></p>
 
-    <h2>4. Data Security &amp; Retention</h2>
-    <p>
-      All communication between the game and our backend services is encrypted in transit using HTTPS/TLS. We retain anonymous purchase and entitlement records only as long as necessary to restore your unlocked items, process refunds/chargebacks, and comply with legal and accounting obligations.
-    </p>
+    <h2>Purchases, refunds and reinstalls</h2>
+    <p>Google Play handles payment. The game sends the installation ID, game ID,
+      product ID and purchase token to our Supabase backend for verification. For
+      permanent passes it can also send the order ID, original Play receipt and signature.
+      We check the purchase with Google Play before unlocking anything.</p>
+    <p>Supabase keeps purchase and refund records, including Google’s verification
+      response, order IDs, tokens, balances, entitlements and account status. We use
+      them to prevent duplicate grants, handle refunds and restore purchases.
+      These operational checks and records also apply in child mode, independently of analytics.</p>
+    <p>On a fresh installation we can link verified permanent passes to the new ID.
+      This does not transfer the previous installation’s gem balance or consumable items.</p>
 
-    <h2>5. Data Deletion Requests</h2>
-    <p>
-      Because our games do not collect email addresses or user accounts, you can delete local save data at any time by clearing the app's storage or uninstalling the game. To request deletion of server-side anonymous player records or purchase-restore history, email us at <a href="mailto:letsdisdoggie@gmail.com">letsdisdoggie@gmail.com</a> with your in-game Support ID (or Google Play Order ID, if applicable). We will process verified deletion requests within 30 days.
-    </p>
+    <h2>Service providers</h2>
+    <p>Google and Supabase process data to provide these services. Network requests
+      expose connection information such as an IP address to the receiving service.
+      Google SDKs may also process device identifiers, interactions and diagnostics,
+      depending on the service and settings. See the
+      <a href="https://policies.google.com/privacy">Google Privacy Policy</a>,
+      <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>
+      and <a href="https://supabase.com/privacy">Supabase Privacy Policy</a>.</p>
 
-    <h2>6. Changes to This Policy</h2>
-    <p>
-      We may update this Privacy Policy as we launch new games or update our services. The "Last Updated" date at the top of this page reflects the latest revision.
-    </p>
-
-    <h2>7. Contact Us</h2>
-    <p>
-      If you have questions about this Privacy Policy, children's privacy, or your data rights, contact GreatestMobileDev at:<br />
-      <strong>Email:</strong> <a href="mailto:letsdisdoggie@gmail.com">letsdisdoggie@gmail.com</a>
-    </p>
+    <h2>How to request deletion</h2>
+    <p>Clearing app storage removes local saves. It does not delete server records.
+      Before clearing storage, open <strong>Settings → Privacy &amp; Support</strong> and
+      tap <strong>Copy Support ID</strong>. Keep this ID private.</p>
+    <p>You or a parent or guardian can email
+      <a href="mailto:letsdisdoggie@gmail.com">letsdisdoggie@gmail.com</a> with your
+      <strong>Support ID</strong> or <strong>Google Play Order ID</strong> and ask us
+      to delete the associated records. We use your email and the ID to handle the
+      request. We process verified deletion requests within <strong>30 days</strong>.
+      Please do not send payment details or purchase tokens.</p>
   </main>
 </body>
 </html>
