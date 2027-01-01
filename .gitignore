@@ -1,0 +1,11 @@
+# Local secrets & environment
+.env
+.env.*
+!.env.example
+
+# Logs, caches & OS files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.vscode/
